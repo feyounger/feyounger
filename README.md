@@ -12,21 +12,22 @@
 
 ### Hi, I'm feyoung 👋
 
-I'm a developer who works with **Go** and **cloud-native** infrastructure, and enjoys building small tools that make daily work smoother. I learn by doing — from backend libraries to native macOS apps. Lately I've been exploring **AI agents**: how they plan, use tools, retain context, and work together.
+I'm a developer who likes **Go**, **cloud-native** infrastructure, and small tools that make daily work smoother. I learn by building — from backend libraries to native macOS apps. I'm also interested in **AI agents**: how they plan, use tools, remember context, and work together.
 
-> 我写 Go，关注云原生基础设施，也喜欢做一些能让日常工作更顺手的小工具。我通过动手构建来学习——从后端库到原生 macOS 应用。最近正在探索 **AI Agent**：它们如何规划、调用工具、记住上下文并互相协作。
+> 我写 Go，关注云原生基础设施，也喜欢做一些能让日常工作更顺手的小工具。我在构建中学习——从后端库到原生 macOS 应用。我也对 **AI Agent** 感兴趣：它们如何规划、调用工具、记住上下文并协作。
 
-- 🔭 Currently building **[PasteClone](https://github.com/feyounger/PasteClone)** — a native macOS clipboard manager
-- 🌱 Exploring **Go**, **Kubernetes** and the CNCF ecosystem
-- 🤖 Exploring **AI agent** research — tool use, memory, multi-agent collaboration, evaluation
-- 🧪 Tinkering with developer tools, **MongoDB** helpers and algorithm practice
-- 🌐 More notes at **[feyoung.cn](http://www.feyoung.cn/)**
+### 🎯 Focus
+
+- **Go & backend** — services, libraries, and tooling
+- **Cloud-native** — Kubernetes and the CNCF ecosystem
+- **AI agents** — planning, tool use, memory, evaluation, and collaboration
+- **Developer tools** — from MongoDB helpers to native macOS apps
 
 ---
 
 ### 🤖 AI Agents
 
-I'm especially curious about how agents turn intent into reliable action. My current reading and experiments revolve around:
+I'm interested in how agents turn intent into reliable action. Topics I find interesting:
 
 - **Tool use & planning** — function calling, MCP, multi-step task execution
 - **Memory & context** — context engineering, retrieval, long-term memory and forgetting
