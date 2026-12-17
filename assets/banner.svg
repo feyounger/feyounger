@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="feyoung — Go, Cloud Native, macOS tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.58" stop-color="#0b2233"/>
+      <stop offset="1" stop-color="#0e3b44"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="88%" cy="0%" r="72%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="2%" cy="100%" r="65%">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#99f6e4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#glowB)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <g font-family="'SF Pro Display', 'Helvetica Neue', Arial, sans-serif">
+    <text x="66" y="84" font-size="18" font-weight="600" letter-spacing="5.5" fill="#5eead4">HELLO, WORLD</text>
+    <text x="61" y="181" font-size="82" font-weight="700" fill="url(#nameGradient)">feyoung</text>
+    <rect x="66" y="204" width="42" height="3" rx="1.5" fill="#2dd4bf"/>
+    <text x="124" y="214" font-size="19" font-weight="500" fill="#a8c0d0">Go · Cloud Native · macOS tools</text>
+    <text x="66" y="252" font-size="13" letter-spacing="1.2" fill="#58778d">github.com/feyounger</text>
+  </g>
+
+  <g transform="translate(790 46)">
+    <rect width="350" height="188" rx="16" fill="#06121e" fill-opacity="0.88" stroke="#24465c" stroke-opacity="0.75"/>
+    <circle cx="22" cy="22" r="4.5" fill="#f87171"/>
+    <circle cx="39" cy="22" r="4.5" fill="#fbbf24"/>
+    <circle cx="56" cy="22" r="4.5" fill="#34d399"/>
+    <text x="76" y="26" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#638196">main.go</text>
+    <line x1="0" y1="44" x2="350" y2="44" stroke="#24465c" stroke-opacity="0.55"/>
+
+    <g font-family="'SF Mono', Menlo, Consolas, monospace" font-size="13.5">
+      <text x="22" y="73" fill="#c084fc">package</text>
+      <text x="90" y="73" fill="#e2e8f0">main</text>
+      <text x="22" y="103" fill="#c084fc">func</text>
+      <text x="61" y="103" fill="#7dd3fc">main</text>
+      <text x="99" y="103" fill="#e2e8f0">() {</text>
+      <text x="42" y="131" fill="#5eead4">println</text>
+      <text x="99" y="131" fill="#e2e8f0">(</text>
+      <text x="108" y="131" fill="#fcd34d">"build · ship · learn"</text>
+      <text x="289" y="131" fill="#e2e8f0">)</text>
+      <text x="22" y="159" fill="#e2e8f0">}</text>
+    </g>
+  </g>
+</svg>
