@@ -12,9 +12,9 @@
 
 ### Hi, I'm feyoung 👋
 
-I write **Go**, explore **cloud-native** infrastructure, and build small tools that make everyday work a little lighter. I learn by building — from backend libraries to a native macOS app. Lately I've been diving into **AI agents**: how they plan, use tools, remember context and work together.
+I'm a developer who works with **Go** and **cloud-native** infrastructure, and enjoys building small tools that make daily work smoother. I learn by doing — from backend libraries to native macOS apps. Lately I've been exploring **AI agents**: how they plan, use tools, retain context, and work together.
 
-> 写 Go，关注云原生，也喜欢做点能让日常更顺手的小工具。
+> 我写 Go，关注云原生基础设施，也喜欢做一些能让日常工作更顺手的小工具。我通过动手构建来学习——从后端库到原生 macOS 应用。最近正在探索 **AI Agent**：它们如何规划、调用工具、记住上下文并互相协作。
 
 - 🔭 Currently building **[PasteClone](https://github.com/feyounger/PasteClone)** — a native macOS clipboard manager
 - 🌱 Exploring **Go**, **Kubernetes** and the CNCF ecosystem
