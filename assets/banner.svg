@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="feyoung — Go, Cloud Native, macOS tools">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="feyoung — Go, Cloud Native, AI agents, macOS tools">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#07111f"/>
@@ -32,7 +32,7 @@
     <text x="66" y="84" font-size="18" font-weight="600" letter-spacing="5.5" fill="#5eead4">HELLO, WORLD</text>
     <text x="61" y="181" font-size="82" font-weight="700" fill="url(#nameGradient)">feyoung</text>
     <rect x="66" y="204" width="42" height="3" rx="1.5" fill="#2dd4bf"/>
-    <text x="124" y="214" font-size="19" font-weight="500" fill="#a8c0d0">Go · Cloud Native · macOS tools</text>
+    <text x="124" y="214" font-size="19" font-weight="500" fill="#a8c0d0">Go · Cloud Native · AI agents · macOS tools</text>
     <text x="66" y="252" font-size="13" letter-spacing="1.2" fill="#58778d">github.com/feyounger</text>
   </g>
 

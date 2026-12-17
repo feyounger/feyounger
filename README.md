@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/feyounger">
-    <img src="./assets/banner.svg" alt="feyoung — Go, Cloud Native, macOS tools" width="100%">
+    <img src="./assets/banner.svg" alt="feyoung — Go, Cloud Native, AI agents, macOS tools" width="100%">
   </a>
 </div>
 
@@ -12,14 +12,29 @@
 
 ### Hi, I'm feyoung 👋
 
-I write **Go**, explore **cloud-native** infrastructure, and build small tools that make everyday work a little lighter. I learn by building — from backend libraries to a native macOS app.
+I write **Go**, explore **cloud-native** infrastructure, and build small tools that make everyday work a little lighter. I learn by building — from backend libraries to a native macOS app. Lately I've been diving into **AI agents**: how they plan, use tools, remember context and work together.
 
 > 写 Go，关注云原生，也喜欢做点能让日常更顺手的小工具。
 
 - 🔭 Currently building **[PasteClone](https://github.com/feyounger/PasteClone)** — a native macOS clipboard manager
 - 🌱 Exploring **Go**, **Kubernetes** and the CNCF ecosystem
+- 🤖 Exploring **AI agent** research — tool use, memory, multi-agent collaboration, evaluation
 - 🧪 Tinkering with developer tools, **MongoDB** helpers and algorithm practice
 - 🌐 More notes at **[feyoung.cn](http://www.feyoung.cn/)**
+
+---
+
+### 🤖 AI Agents
+
+I'm especially curious about how agents turn intent into reliable action. My current reading and experiments revolve around:
+
+- **Tool use & planning** — function calling, MCP, multi-step task execution
+- **Memory & context** — context engineering, retrieval, long-term memory and forgetting
+- **Multi-agent systems** — role design, handoffs, reviewer/critic loops
+- **Evaluation & reliability** — benchmarks, failure analysis, safety and controllability
+- **Local-first agents** — private desktop and terminal agents that work with real developer tools
+
+> 关注 AI Agent 的工具调用、记忆与上下文、多智能体协作、评测，以及本地优先的智能体。
 
 ---
 
