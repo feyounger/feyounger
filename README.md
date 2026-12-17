@@ -5,9 +5,13 @@
 </div>
 
 <p align="center">
-  <a href="http://www.feyoung.cn/"><img alt="Website" src="https://img.shields.io/badge/Website-feyoung.cn-0F766E?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
-  <a href="mailto:1477865250@qq.com"><img alt="Email" src="https://img.shields.io/badge/Email-1477865250%40qq.com-0F172A?style=flat-square&amp;logo=maildotru&amp;logoColor=white"></a>
-  <a href="https://github.com/feyounger"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-feyounger-181717?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1100&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=740&amp;lines=Go+developer;Cloud-native+infrastructure;AI+agent+enthusiast;Small+tool+builder;Native+macOS+apps" alt="Go developer, cloud-native infrastructure, AI agent enthusiast, small tool builder, native macOS apps"></a>
+</p>
+
+<p align="center">
+  <a href="http://www.feyoung.cn/"><img alt="Website" src="https://img.shields.io/badge/Website-feyoung.cn-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
+  <a href="mailto:1477865250@qq.com"><img alt="Email" src="https://img.shields.io/badge/Email-1477865250%40qq.com-0F172A?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white"></a>
+  <a href="https://github.com/feyounger"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-feyounger-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ### Hi, I'm feyoung 👋
@@ -22,6 +26,19 @@ I'm a developer who likes **Go**, **cloud-native** infrastructure, and small too
 - **Cloud-native** — Kubernetes and the CNCF ecosystem
 - **AI agents** — planning, tool use, memory, evaluation, and collaboration
 - **Developer tools** — from MongoDB helpers to native macOS apps
+
+---
+
+### 🌌 GitHub at a glance
+
+<p align="center">
+  <img width="48%" src="https://gitcard-studio.creativecode.com.co/api/stats?username=feyounger&amp;theme=tokyonight&amp;locale=en" alt="GitHub stats for feyounger">
+  <img width="48%" src="https://streak-stats.demolab.com?user=feyounger&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for feyounger">
+</p>
+
+<p align="center">
+  <img width="96%" src="https://gitcard-studio.creativecode.com.co/api/commit-activity?username=feyounger&amp;theme=tokyonight&amp;locale=en" alt="7x24 commit activity heatmap for feyounger">
+</p>
 
 ---
 
@@ -57,13 +74,8 @@ I'm interested in how agents turn intent into reliable action. Topics I find int
 
 ### 🧰 Toolbox
 
-<p>
-  <a href="https://go.dev/"><img alt="Go language" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white"></a>
-  <a href="https://kubernetes.io/"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white"></a>
-  <a href="https://www.mongodb.com/"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white"></a>
-  <a href="https://www.swift.org/"><img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white"></a>
-  <a href="https://www.sqlite.org/"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white"></a>
-  <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white"></a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,kubernetes,mongodb,swift,sqlite,githubactions&amp;theme=dark" alt="Go, Kubernetes, MongoDB, Swift, SQLite, GitHub Actions">
 </p>
 
 ### 🧪 More in the lab
@@ -73,6 +85,10 @@ I'm interested in how agents turn intent into reliable action. Topics I find int
 | [fmgo](https://github.com/feyounger/fmgo) | A small helper for working with MongoDB via the Go driver |
 | [go-base](https://github.com/feyounger/go-base) | Go basics and examples |
 | [leetcode-day](https://github.com/feyounger/leetcode-day) | Algorithm practice in Go |
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=feyounger&amp;style=for-the-badge&amp;color=0E75B6">
+</p>
 
 <p align="center">
   <sub>Thanks for stopping by — always happy to connect.</sub>
