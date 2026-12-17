@@ -68,20 +68,6 @@ I'm interested in how agents turn intent into reliable action. Topics I find int
   <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-111827?style=flat-square&amp;logo=apple&amp;logoColor=white">
 </p>
 
-### 🧰 Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,kubernetes,mongodb,swift,sqlite,githubactions&amp;theme=dark" alt="Go, Kubernetes, MongoDB, Swift, SQLite, GitHub Actions">
-</p>
-
-### 🧪 More in the lab
-
-| Project | What is it? |
-| --- | --- |
-| [fmgo](https://github.com/feyounger/fmgo) | A small helper for working with MongoDB via the Go driver |
-| [go-base](https://github.com/feyounger/go-base) | Go basics and examples |
-| [leetcode-day](https://github.com/feyounger/leetcode-day) | Algorithm practice in Go |
-
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=feyounger&amp;style=for-the-badge&amp;color=0E75B6">
 </p>
