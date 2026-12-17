@@ -36,10 +36,6 @@ I'm a developer who likes **Go**, **cloud-native** infrastructure, and small too
   <img width="48%" src="https://streak-stats.demolab.com?user=feyounger&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for feyounger">
 </p>
 
-<p align="center">
-  <img width="96%" src="https://gitcard-studio.creativecode.com.co/api/commit-activity?username=feyounger&amp;theme=tokyonight&amp;locale=en" alt="7x24 commit activity heatmap for feyounger">
-</p>
-
 ---
 
 ### 🤖 AI Agents
