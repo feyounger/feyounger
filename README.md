@@ -55,7 +55,7 @@ I'm interested in how agents turn intent into reliable action. Topics I find int
 ### 🚀 Featured project
 
 <a href="https://github.com/feyounger/PasteClone">
-  <img src="https://raw.githubusercontent.com/feyounger/PasteClone/main/screenshots/panel.png" alt="PasteClone — a native macOS clipboard manager" width="100%">
+  <img src="https://raw.githubusercontent.com/feyounger/PasteClone/main/screenshots/panel-0.6.3.png" alt="PasteClone — a native macOS clipboard manager" width="100%">
 </a>
 
 **[PasteClone](https://github.com/feyounger/PasteClone)** is a native macOS clipboard manager prototype. It keeps clipboard history, searches with full-text indexing, reads text from images with OCR, and lets me organize snippets, lists and a sequential **Paste Stack**.
